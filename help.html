@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<!--
+    Course: CIS133DA
+    Section: 27531
+    Final Exam Project
+    Developer: Kamsi Offor
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Kamsi Offor">
+    <meta name="description" content="Discover ways to help people experiencing homelessness.">
+    <title>How to Help | Helping Homeless People</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="scripts/script.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>How to Help</h1>
+    <p>Small actions can make a meaningful difference.</p>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Homelessness</a>
+        <a href="help.html" aria-current="page">How to Help</a>
+        <a href="resources.html">Resources</a>
+        <a href="policies.html">Policies</a>
+    </nav>
+</header>
+
+<main>
+    <section class="content-section">
+        <img src="images/volunteers.jpg" alt="Volunteers working together to support their community">
+        <div>
+            <h2>Ways to Make a Difference</h2>
+            <p>Supporting people experiencing homelessness can include helping them access housing and services. Prevention is also important because assistance before someone loses housing can help keep them stable (Hartman, 2025).</p>
+            <ul>
+                <li>Donate food, clothing, and essential supplies.</li>
+                <li>Volunteer with community support organizations.</li>
+                <li>Support rental and utility assistance programs.</li>
+                <li>Help connect people with employment services.</li>
+                <li>Treat everyone with dignity and respect.</li>
+            </ul>
+            <h2>Get Involved</h2>
+            <p>Use the form below to express your interest in learning more about community involvement.</p>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <h2>Community Interest Form</h2>
+        <form id="interestForm">
+            <label for="visitorName">Your name:</label>
+            <input type="text" id="visitorName" name="visitorName" required>
+
+            <label for="visitorEmail">Email address:</label>
+            <input type="email" id="visitorEmail" name="visitorEmail" required>
+
+            <label for="interest">How would you like to help?</label>
+            <select id="interest" name="interest" required>
+                <option value="">Select an option</option>
+                <option value="Donations">Donations</option>
+                <option value="Volunteering">Volunteering</option>
+                <option value="Community resources">Community resources</option>
+            </select>
+
+            <button type="submit">Submit</button>
+            <p id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Helping Homeless People | CIS133DA</p>
+</footer>
+</body>
+</html>
